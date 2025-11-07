@@ -290,7 +290,7 @@ input{
     gap: 5px;
     justify-content: center;
     align-items: center;
-    margin-top: 5px;
+    margin-top: 6px;
 }
 .diagonistic, .body{
     display: flex;
